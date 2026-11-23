@@ -3,6 +3,14 @@
   "faqs": [],
   "blog_posts": [
     {
+      "title": "Executive Search Trends in Pakistan 2025",
+      "category": "HR",
+      "content": "",
+      "excerpt": "...",
+      "date": "23/11/2026",
+      "readTime": "3 min"
+    },
+    {
       "title": "Corporate Law Services in Lahore 2025",
       "category": "Legal",
       "content": "",
@@ -233,19 +241,10 @@
       "excerpt": "...",
       "date": "13/08/2026",
       "readTime": "3 min"
-    },
-    {
-      "title": "Executive Search Trends in Pakistan 2025",
-      "category": "HR",
-      "content": "",
-      "excerpt": "...",
-      "date": "10/08/2026",
-      "readTime": "3 min"
     }
   ],
-  "runs": 36,
+  "runs": 37,
   "used_topics": [
-    "Executive Search Trends in Pakistan 2025",
     "HR Payroll Management Best Practices Pakistan",
     "Contract Drafting Essentials for Pakistani Businesses",
     "Executive Search Trends in Pakistan 2025",
@@ -274,7 +273,8 @@
     "HR Payroll Management Best Practices Pakistan",
     "Germany Scholarships for Pakistani Students 2025",
     "HR Payroll Management Best Practices Pakistan",
-    "Corporate Law Services in Lahore 2025"
+    "Corporate Law Services in Lahore 2025",
+    "Executive Search Trends in Pakistan 2025"
   ],
-  "lastRun": "2026-11-19T17:49:45.310Z"
+  "lastRun": "2026-11-23T14:18:02.812Z"
 }
