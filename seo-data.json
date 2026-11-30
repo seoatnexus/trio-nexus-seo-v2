@@ -3,6 +3,14 @@
   "faqs": [],
   "blog_posts": [
     {
+      "title": "Executive Search Trends in Pakistan 2025",
+      "category": "HR",
+      "content": "",
+      "excerpt": "...",
+      "date": "30/11/2026",
+      "readTime": "3 min"
+    },
+    {
       "title": "Germany Scholarships for Pakistani Students 2025",
       "category": "Study Abroad",
       "content": "",
@@ -233,19 +241,10 @@
       "excerpt": "...",
       "date": "20/08/2026",
       "readTime": "3 min"
-    },
-    {
-      "title": "Contract Drafting Essentials for Pakistani Businesses",
-      "category": "Legal",
-      "content": "",
-      "excerpt": "...",
-      "date": "17/08/2026",
-      "readTime": "3 min"
     }
   ],
-  "runs": 38,
+  "runs": 39,
   "used_topics": [
-    "Contract Drafting Essentials for Pakistani Businesses",
     "Executive Search Trends in Pakistan 2025",
     "HR Payroll Management Best Practices Pakistan",
     "HR Payroll Management Best Practices Pakistan",
@@ -274,7 +273,8 @@
     "HR Payroll Management Best Practices Pakistan",
     "Corporate Law Services in Lahore 2025",
     "Executive Search Trends in Pakistan 2025",
-    "Germany Scholarships for Pakistani Students 2025"
+    "Germany Scholarships for Pakistani Students 2025",
+    "Executive Search Trends in Pakistan 2025"
   ],
-  "lastRun": "2026-11-26T18:43:05.558Z"
+  "lastRun": "2026-11-30T15:07:20.752Z"
 }
