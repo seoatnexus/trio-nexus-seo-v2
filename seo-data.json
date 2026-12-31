@@ -3,6 +3,14 @@
   "faqs": [],
   "blog_posts": [
     {
+      "title": "Corporate Law Services in Lahore 2025",
+      "category": "Legal",
+      "content": "",
+      "excerpt": "...",
+      "date": "31/12/2026",
+      "readTime": "3 min"
+    },
+    {
       "title": "Germany Scholarships for Pakistani Students 2025",
       "category": "Study Abroad",
       "content": "",
@@ -233,19 +241,10 @@
       "excerpt": "...",
       "date": "21/09/2026",
       "readTime": "3 min"
-    },
-    {
-      "title": "HR Payroll Management Best Practices Pakistan",
-      "category": "HR",
-      "content": "",
-      "excerpt": "...",
-      "date": "17/09/2026",
-      "readTime": "3 min"
     }
   ],
-  "runs": 47,
+  "runs": 48,
   "used_topics": [
-    "HR Payroll Management Best Practices Pakistan",
     "Germany Scholarships for Pakistani Students 2025",
     "Germany Scholarships for Pakistani Students 2025",
     "Corporate Law Services in Lahore 2025",
@@ -274,7 +273,8 @@
     "Executive Search Trends in Pakistan 2025",
     "Germany Scholarships for Pakistani Students 2025",
     "Corporate Law Services in Lahore 2025",
-    "Germany Scholarships for Pakistani Students 2025"
+    "Germany Scholarships for Pakistani Students 2025",
+    "Corporate Law Services in Lahore 2025"
   ],
-  "lastRun": "2026-12-28T12:55:26.393Z"
+  "lastRun": "2026-12-31T16:53:42.360Z"
 }
